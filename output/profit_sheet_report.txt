@@ -1,0 +1,7 @@
+EC原価・利益計算表 作成レポート
+====================================
+入力CSV: raw\products.csv
+商品数: 5
+為替レート: 1元 = 25円（設定シートで変更可能）
+対応チャネル: Amazon / 楽天 / Shopify / Yahoo
+出力Excel: output\ec_profit_calculator.xlsx

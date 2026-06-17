@@ -1,0 +1,6 @@
+sku,product_name,product_weight_g,product_size_cm,china_unit_price_cny,purchase_quantity,international_shipping_total,inspection_fee_total,proxy_fee_total,packaging_cost_per_item,bundled_item_cost_per_item,customs_total,consumption_tax_total,amazon_price,rakuten_price,shopify_price,yahoo_price,amazon_fee_rate,rakuten_fee_rate,shopify_fee_rate,yahoo_fee_rate,target_profit_rate
+SKU-001,ワイヤレスイヤホン,120,10x8x4,52,100,18000,5000,3000,80,0,7000,5000,3980,4180,3880,4080,0.10,0.09,0.035,0.08,0.25
+SKU-002,スマホケース,60,18x10x2,18,200,16000,4000,2500,50,30,6000,4500,1980,2180,1880,2080,0.10,0.09,0.035,0.08,0.25
+SKU-003,保温ボトル,330,25x8x8,42,80,22000,4500,2800,70,0,8000,5500,2480,2680,2380,2580,0.10,0.09,0.035,0.08,0.25
+SKU-004,デスクライト,780,30x16x12,95,60,30000,6000,4200,120,0,12000,8500,4980,5280,4880,5180,0.10,0.09,0.035,0.08,0.25
+SKU-005,収納ボックス,450,32x22x12,25,150,24000,3500,2500,60,20,9000,6500,1680,1880,1580,1780,0.10,0.09,0.035,0.08,0.25
